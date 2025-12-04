@@ -26,7 +26,7 @@ export default function RootLayout({
     return (
         <html lang="en">
             <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
-                <div className="m-auto mt-8">
+                <div className="m-auto px-8 mt-8">
                     <Navigation />
                     {children}
                 </div>
